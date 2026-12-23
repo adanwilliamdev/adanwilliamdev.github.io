@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 const roles = [
   "Desenvolvedor Backend Java Júnior",
   "Spring Boot & PostgreSQL",
-  "APIs REST, Multi-tenant & Microsserviços",
+  "APIs REST, Multi-tenant & Concorrência",
   "Ex-Infra & NOC",
 ];
 
